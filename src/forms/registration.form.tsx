@@ -1,3 +1,6 @@
+"use client"
+
+import { registerUser } from "@/actions/register"
 import { Form } from "@heroui/form"
 import { Input } from "@heroui/input"
 import { Button } from "@heroui/react"
@@ -23,6 +26,8 @@ const RegistrationForm = ( { onClose }: IProps ) => {
     const handleSubmit = async (e: React.FormEvent) => {
         e.preventDefault()
         console.log("Форма отправлена : ", formData)
+
+        registerUser(formData)
 
         onClose()
     }

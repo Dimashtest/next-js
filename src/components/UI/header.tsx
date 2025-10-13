@@ -41,7 +41,7 @@ export default function Login() {
                         return (
                             <NavbarItem isActive key={item.name}>
                                 <Link aria-current="page" href={item.href}
-                                    className={`px-3 py-1 ${isActive ? "text-blue-300" : "text-black"}`}>
+                                    className={`px-3 py-1 ${isActive ? "text-blue-300" : "text-whie"}`}>
                                     {item.name}
                                 </Link>
                             </NavbarItem>
